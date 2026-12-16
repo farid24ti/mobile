@@ -13,6 +13,7 @@ import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.farid_24tif.Home.pertemuan_10.TenthActivity
 import com.example.farid_24tif.Home.pertemuan_11.EleventhActivity
+import com.example.farid_24tif.Home.pertemuan_14.FourteenthActivity
 import com.example.farid_24tif.Home.pertemuan_4.FourthActivity
 import com.example.farid_24tif.Home.pertemuan_5.FifthActivity
 import com.example.farid_24tif.Home.pertemuan_6.SplashScreenActivity
@@ -63,6 +64,9 @@ class HomeFragment : Fragment() {
         }
         binding.btnToEleventh.setOnClickListener {
             startActivity(Intent(requireContext(), EleventhActivity::class.java))
+        }
+        binding.btnToFourteenth.setOnClickListener {
+            startActivity(Intent(requireContext(), FourteenthActivity::class.java))
         }
 
         val sharedPref = requireContext().getSharedPreferences("user_pref", MODE_PRIVATE)
